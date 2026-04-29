@@ -1,0 +1,124 @@
+<html>
+<head>
+<title>Tiket Pesawat Sakura</title>
+
+<style>
+
+body {
+    font-family: Arial;
+    background: linear-gradient(to bottom, #ffc0cb, #ffe6f0);
+    overflow: hidden;
+}
+
+/* Kotak form */
+.container {
+    width: 600px;
+    border: 2px solid black;
+    padding: 25px;
+    margin: 50px auto;
+    background-color: #ffe6f2;
+    position: relative;
+    z-index: 2;
+}
+
+h2 {
+    text-align: center;
+    font-weight: bold;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 8px 15px;
+    margin-right: 5px;
+}
+
+/* Sakura jatuh */
+.sakura {
+    position: fixed;
+    top: -10px;
+    width: 15px;
+    height: 15px;
+    background: pink;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10px) translateX(0px);
+    }
+    100% {
+        transform: translateY(100vh) translateX(50px);
+    }
+}
+
+/* Banyak bunga jatuh */
+.sakura:nth-child(1) { left: 10%; animation-duration: 7s; }
+.sakura:nth-child(2) { left: 30%; animation-duration: 9s; }
+.sakura:nth-child(3) { left: 50%; animation-duration: 6s; }
+.sakura:nth-child(4) { left: 70%; animation-duration: 8s; }
+.sakura:nth-child(5) { left: 90%; animation-duration: 10s; }
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Bunga sakura jatuh -->
+<div class="sakura"></div>
+<div class="sakura"></div>
+<div class="sakura"></div>
+<div class="sakura"></div>
+<div class="sakura"></div>
+
+<div class="container">
+
+<h2><b>TIKET PESAWAT</b></h2>
+
+<form>
+
+<label>Flight</label>
+<input type="text" name="flight">
+
+<label>Name</label>
+<input type="text" name="name">
+
+<label>From</label>
+<input type="text" name="from">
+
+<label>To</label>
+<input type="text" name="to">
+
+<label>Date</label>
+<input type="date" name="date">
+
+<label>Seat</label>
+<input type="text" name="seat">
+
+<label>Boarding Time</label>
+<input type="time" name="boarding">
+
+<label>Gate</label>
+<input type="text" name="gate">
+
+<button type="submit">Simpan</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
